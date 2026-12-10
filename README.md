@@ -22,7 +22,7 @@ My academic projects span data preparation, dimensional modeling, machine learni
 | Deep Learning | PyTorch, torchvision, MLPs, CNNs, RNNs, LSTMs, GRUs, sequence-to-sequence models | |
 | Big Data & Data Engineering | Talend, ETL, Medallion architecture, dimensional modeling, Apache Airflow and MinIO in a team pipeline | Hadoop, HDFS, MapReduce, Apache Spark, Hive, Pig, Kafka |
 | Business Intelligence | Power BI, DAX, KPI development, interactive dashboards | |
-| Databases | PostgreSQL, relational schemas, star schemas, warehouse loading | |
+| Databases | PostgreSQL, SQLite, relational schemas, star schemas, warehouse loading | |
 | Web Development | HTML, CSS, JavaScript, React, FastAPI, Flask, REST APIs | |
 | Development Tools | Git, GitHub, Docker, Docker Compose, Maven, Jupyter, uv | |
 | Generative & Agentic AI | LangChain, LLM APIs, retrieval-augmented generation (RAG), LangGraph, Ollama, MCP, and human-in-the-loop workflows | LLM tokenization |
@@ -37,6 +37,15 @@ A manufacturing defect classification and recommendation project. The public dem
 
 - **Technologies** — Python, pandas, NumPy, SciPy, scikit-learn, imbalanced-learn, Flask.
 - **My contribution** — Completed the full capstone, including data preparation, statistical analysis, model comparison, nearest-neighbor and genetic algorithm experiments, and development and testing of the original web application.
+
+### [ChurnWise AI](https://github.com/HaZineb/ChurnWise-AI)
+
+**Data Science, Machine Learning & Business Intelligence** ? June 2026 ? Individual academic project
+
+An end-to-end churn analytics platform for the IBM Telco Customer Churn sample. It combines data imports, customer risk scoring, an analytics assistant, and Power BI reporting.
+
+- **Technologies** ? Python, pandas, scikit-learn, FastAPI, React, SQLite, Power BI, DAX, Ollama, Docker Compose.
+- **My contribution** ? Designed and built the platform, including the data workflow, logistic regression model, analytics assistant, and five Power BI dashboards. I also developed the project plan and assessed the business opportunity and feasibility.
 
 ### [Jumia Data Engineering Pipeline](https://github.com/HaZineb/jumia-data-engineering-pipeline)
 
