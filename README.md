@@ -17,8 +17,8 @@ My academic projects span data preparation, dimensional modeling, machine learni
 | Domain | Hands-on Experience | Foundational Knowledge |
 | --- | --- | --- |
 | Programming | Python, Java, SQL, JavaScript | |
-| Data Science | NumPy, pandas, data cleaning and enrichment, exploratory data analysis, descriptive statistics, Matplotlib, seaborn | |
-| Machine Learning | Regression, clustering (K-means and spectral clustering), recommendation systems, classification workflows and model evaluation with scikit-learn | |
+| Data Science | NumPy, pandas, data cleaning and enrichment, exploratory data analysis, descriptive statistics, statistical testing with SciPy, Matplotlib, seaborn | |
+| Machine Learning | Regression, clustering (K-means and spectral clustering), recommendation systems, genetic algorithms, classification workflows and model evaluation with scikit-learn | |
 | Deep Learning | PyTorch, torchvision, MLPs, CNNs, RNNs, LSTMs, GRUs, sequence-to-sequence models | |
 | Big Data & Data Engineering | Talend, ETL, Medallion architecture, dimensional modeling, Apache Airflow and MinIO in a team pipeline | Hadoop, HDFS, MapReduce, Apache Spark, Hive, Pig, Kafka |
 | Business Intelligence | Power BI, DAX, KPI development, interactive dashboards | |
@@ -28,6 +28,15 @@ My academic projects span data preparation, dimensional modeling, machine learni
 | Generative & Agentic AI | LangChain, LLM APIs, retrieval-augmented generation (RAG), LangGraph, Ollama, MCP, and human-in-the-loop workflows | LLM tokenization |
 
 ## Featured Projects
+
+### [Production Defect Optimization](https://github.com/HaZineb/Production-Defect-Optimization)
+
+**Data Science & Machine Learning** · May 2025 · Individual academic capstone
+
+A manufacturing defect classification and recommendation project. The public demonstration uses synthetic data to protect company confidentiality.
+
+- **Technologies** — Python, pandas, NumPy, SciPy, scikit-learn, imbalanced-learn, Flask.
+- **My contribution** — Completed the full capstone, including data preparation, statistical analysis, model comparison, nearest-neighbor and genetic algorithm experiments, and development and testing of the original web application.
 
 ### [Jumia Data Engineering Pipeline](https://github.com/HaZineb/jumia-data-engineering-pipeline)
 
