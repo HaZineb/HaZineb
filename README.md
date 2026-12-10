@@ -80,4 +80,8 @@ I’m seeking a **Fall 2027 internship** in **Data Science, Data Engineering, Ma
 
 ## Contact
 
-I welcome conversations about Fall 2027 internships and the academic projects featured here.
+## Contact
+
+I’m open to internship opportunities and professional connections in Data Science, Data Engineering, Machine Learning, Deep Learning, and Artificial Intelligence.
+
+- **LinkedIn:** [Zineb Haddar](https://www.linkedin.com/in/zineb-haddar-75927b3b4/)
